@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Room</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Custom form styling for "Professional Grunge" feel */
+        input,
+        textarea,
+        select {
+            background-color: transparent;
+            border-bottom: 2px solid #333;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            color: white;
+            border-radius: 0;
+            padding-left: 0;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #1a4031;
+            /* Brand Green */
+            padding-left: 20px;
+            background-color: rgba(26, 64, 49, 0.05);
+        }
+
+        /* Custom Select Arrow */
+        select {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='white'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 0 center;
+            background-size: 1.5em;
+        }
+    </style>
+</head>
+
+<body class="bg-brand-black text-brand-white bg-noise overflow-x-hidden selection:bg-brand-green selection:text-white">
+
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="container mx-auto px-6 py-6 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="block w-24 md:w-32 transition duration-300 opacity-100 hover:opacity-80">
+                <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-12">
+                <a href="about.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">About</a>
+                <a href="services.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Services</a>
+                <a href="portfolio.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Work</a>
+                <a href="testimonials.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Voices</a>
+
+                <!-- CTA -->
+                <a href="contact.html"
+                    class="text-xs font-bold uppercase tracking-widest text-brand-green border-b border-brand-green hover:text-white hover:border-white transition duration-300 pb-0.5">
+                    Start Project
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed inset-0 glass z-50 flex flex-col justify-center px-10 backdrop-blur-2xl">
+        <div class="flex flex-col space-y-6">
+            <a href="about.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">About</a>
+            <a href="services.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Services</a>
+            <a href="portfolio.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Work</a>
+            <a href="testimonials.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Voices</a>
+            <a href="contact.html" class="text-4xl font-heading font-bold text-brand-green mt-8">Start Project</a>
+        </div>
+    </div>
+
+    <main class="pt-48 pb-20">
+        <!-- 1. Intro -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="max-w-4xl reveal">
+                <h1 class="text-4xl md:text-8xl font-heading font-bold mb-10 tracking-tighter leading-[0.9]">
+                    START A<br>CONVERSATION.
+                </h1>
+                <p
+                    class="text-xl md:text-2xl leading-relaxed text-gray-300 border-l-2 border-brand-green pl-6 max-w-2xl">
+                    Ready to define your category? Let's talk about where you are, and where you need to be.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Interactive Area (Split) -->
+        <section class="container mx-auto px-6 mb-32">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24">
+
+                <!-- Direct Info -->
+                <div class="space-y-16 reveal order-2 md:order-1">
+                    <div>
+                        <h3 class="text-brand-green text-xs font-bold uppercase tracking-widest mb-4">Direct Line</h3>
+                        <a href="mailto:theroomcreate@gmail.com"
+                            class="block text-2xl md:text-4xl font-heading font-bold hover:text-brand-green transition mb-2 break-all">theroomcreate@gmail.com</a>
+                        <a href="tel:+26778303156" class="block text-xl text-gray-400 hover:text-white transition">+267
+                            78 303 156</a>
+                    </div>
+
+                    <div>
+                        <h3 class="text-brand-green text-xs font-bold uppercase tracking-widest mb-4">Base of Operations
+                        </h3>
+                        <address class="not-italic text-xl leading-relaxed text-gray-300">
+                            Gaborone, Botswana<br>
+                            <span class="text-sm text-gray-500 mt-2 block">By Appointment Only</span>
+                        </address>
+                    </div>
+
+                    <div class="pt-12 border-t border-gray-900">
+                        <span class="text-xs text-gray-500 uppercase tracking-widest">Connect</span>
+                        <div class="flex gap-6 mt-4">
+                            <a href="https://www.linkedin.com/in/lungile-shadreck"
+                                class="text-white hover:text-brand-green font-bold transition"
+                                target="_blank">LinkedIn</a>
+                            <a href="https://www.instagram.com/theroom.creates/"
+                                class="text-white hover:text-brand-green font-bold transition"
+                                target="_blank">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="glass-card p-6 md:p-10 rounded-lg reveal order-1 md:order-2"
+                    style="transition-delay: 200ms;">
+                    <script type="text/javascript">var submitted = false;</script>
+                    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"
+                        onload="if(submitted) {window.location.reload();}"></iframe>
+                    <form class="space-y-16"
+                        action="https://docs.google.com/forms/d/e/1FAIpQLSd0wdF7ZAMwCxEpfVbw7Lyk7J79pK3yeJBUcOs2MOrh6bxs9g/formResponse"
+                        method="POST" target="hidden_iframe" onsubmit="submitted=true;">
+
+
+
+                        <div class="relative group">
+                            <input type="text" id="name" name="entry.791502903" required
+                                class="w-full py-4 text-xl bg-transparent focus:outline-none" placeholder=" ">
+                            <label for="name"
+                                class="absolute left-0 top-4 text-gray-500 font-bold uppercase tracking-widest text-xs transition-all pointer-events-none group-focus-within:-top-6 group-focus-within:text-brand-green group-focus-within:text-xs peer-placeholder-shown:text-xl">
+                                Full Name
+                            </label>
+                        </div>
+
+                        <div class="relative group">
+                            <input type="email" id="email" name="entry.287298908" required
+                                class="w-full py-4 text-xl bg-transparent focus:outline-none" placeholder=" ">
+                            <label for="email"
+                                class="absolute left-0 top-4 text-gray-500 font-bold uppercase tracking-widest text-xs transition-all pointer-events-none group-focus-within:-top-6 group-focus-within:text-brand-green">
+                                Email Address
+                            </label>
+                        </div>
+
+                        <div class="relative group">
+                            <select id="inquiry" name="entry.1964967277" required
+                                class="w-full py-4 text-xl bg-transparent focus:outline-none text-gray-300">
+                                <option value="" disabled selected class="bg-brand-black">Select Inquiry Type</option>
+                                <option value="Branding & Visual Identity" class="bg-brand-black">Branding & Visual
+                                    Identity</option>
+                                <option value="Brand Strategy & Positioning" class="bg-brand-black">Brand Strategy &
+                                    Positioning</option>
+                                <option value="Website Design & Development" class="bg-brand-black">Website Design &
+                                    Development</option>
+                                <option value="Social Media & Campaign Design" class="bg-brand-black">Social Media &
+                                    Campaign Design</option>
+                                <option value="Portfolio / CV / Personal Brand" class="bg-brand-black">Portfolio / CV /
+                                    Personal Brand</option>
+                                <option value="Consultation Only" class="bg-brand-black">Consultation Only</option>
+                                <option value="Other (please specify below)" class="bg-brand-black">Other (please
+                                    specify below)</option>
+                            </select>
+                        </div>
+
+                        <div class="relative group">
+                            <textarea id="message" name="entry.1839057914" rows="3" required
+                                class="w-full py-4 text-xl bg-transparent focus:outline-none"
+                                placeholder=" "></textarea>
+                            <label for="message"
+                                class="absolute left-0 top-4 text-gray-500 font-bold uppercase tracking-widest text-xs transition-all pointer-events-none group-focus-within:-top-6 group-focus-within:text-brand-green">
+                                Context / Project Details
+                            </label>
+                        </div>
+
+                        <div class="relative group">
+                            <select id="source" name="entry.34416503" required
+                                class="w-full py-4 text-xl bg-transparent focus:outline-none text-gray-300">
+                                <option value="" disabled selected class="bg-brand-black">How did you hear about The
+                                    Room?</option>
+                                <option value="Referral" class="bg-brand-black">Referral</option>
+                                <option value="Social Media" class="bg-brand-black">Social Media</option>
+                                <option value="Website" class="bg-brand-black">Website</option>
+                                <option value="Google Search" class="bg-brand-black">Google Search</option>
+                                <option value="Other" class="bg-brand-black">Other</option>
+                            </select>
+                        </div>
+
+                        <button type="submit"
+                            class="group relative inline-flex items-center justify-start overflow-hidden pt-4 pb-4 pl-12 pr-12 font-bold tracking-widest uppercase transition-all duration-300 ease-out hover:pl-10 hover:pr-14 bg-white text-brand-black hover:bg-brand-green hover:text-white w-full md:w-auto">
+                            <span class="relative">Transmit Request</span>
+                            <span
+                                class="absolute right-0 translate-x-full transition-transform duration-300 group-hover:-translate-x-4">→</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-gray-900 mt-32 bg-black relative z-10">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm text-gray-400">
+
+                <div class="md:col-span-1">
+                    <a href="index.html" class="block w-20 mb-6 opacity-100 hover:opacity-80 transition">
+                        <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-full object-contain">
+                    </a>
+                    <p class="leading-relaxed max-w-xs">
+                        Strategic clarity for ambitious brands.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Work</a></li>
+                        <li><a href="testimonials.html" class="hover:text-white transition">Voices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="https://www.linkedin.com/in/lungile-shadreck" class="hover:text-white transition"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/theroom.creates/" class="hover:text-white transition"
+                                target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Contact</h4>
+                    <ul class="space-y-4">
+                        <li><a href="mailto:theroomcreate@gmail.com"
+                                class="text-white hover:text-brand-green transition">theroomcreate@gmail.com</a>
+                        </li>
+                        <li>+267 78 303 156</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-20 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-xs opacity-50">
+                <p>&copy; 2026 The Room Consultancy.</p>
+                <p class="mt-2 md:mt-0">Clear. Credible. Commercial.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+        // Simple label interaction script for "floating" labels if placeholder is not shown
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('input', () => {
+                if (input.value) {
+                    input.classList.add('has-content');
+                } else {
+                    input.classList.remove('has-content');
+                }
+            })
+        });
+    </script>
+</body>
+
+</html>

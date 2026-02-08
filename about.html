@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | The Room</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-brand-black text-brand-white bg-noise overflow-x-hidden selection:bg-brand-green selection:text-white">
+
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="container mx-auto px-6 py-6 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="block w-24 md:w-32 transition duration-300 opacity-100 hover:opacity-80">
+                <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-12">
+                <a href="about.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white pb-0.5 transition duration-300">About</a>
+                <a href="services.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Services</a>
+                <a href="portfolio.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Work</a>
+                <a href="testimonials.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Voices</a>
+
+                <!-- CTA -->
+                <a href="contact.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white hover:border-brand-green hover:text-brand-green transition duration-300 pb-0.5">
+                    Start Project
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed inset-0 glass z-50 flex flex-col justify-center px-10 backdrop-blur-2xl">
+        <div class="flex flex-col space-y-6">
+            <a href="about.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">About</a>
+            <a href="services.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Services</a>
+            <a href="portfolio.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Work</a>
+            <a href="testimonials.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Voices</a>
+            <a href="contact.html" class="text-4xl font-heading font-bold text-brand-green mt-8">Start Project</a>
+        </div>
+    </div>
+
+    <main class="pt-48 pb-20">
+        <!-- 1. Introduction: The Room First -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="max-w-4xl reveal">
+                <h1 class="text-5xl md:text-8xl font-heading font-bold mb-10 tracking-tighter text-white leading-[0.9]">
+                    NOT A STUDIO.<br>
+                    <span class="text-brand-green">A PARTNER.</span>
+                </h1>
+                <p class="text-xl md:text-2xl leading-relaxed text-gray-300 border-l-2 border-brand-green pl-6">
+                    The Room exists to close the gap between business strategy and creative execution. We are not here
+                    to decorate your business. We are here to define it.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Founder Section: Babose Lungile Shadreck -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-start">
+
+                <!-- Text Side -->
+                <div class="reveal order-2 md:order-1">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-brand-green mb-8">The Founder</h2>
+                    <h3 class="text-4xl md:text-5xl font-heading font-bold mb-10 text-white leading-tight">Babose
+                        Lungile Shadreck</h3>
+
+                    <div class="space-y-8 text-lg text-gray-300 leading-loose">
+                        <p>
+                            With nearly a decade of experience bridging systems thinking and visual arts, Babose
+                            operates at the intersection of commerce and culture.
+                        </p>
+                        <p>
+                            Having consulted for early-stage startups, established small businesses, and large
+                            organizations, the focus remains constant: <strong class="text-white">clarity</strong>.
+                        </p>
+                        <p>
+                            Babose founded The Room on a simple premise: Most businesses don't need more noise. They
+                            need direction. As a Strategic Design Consultant, Babose helps leaders finding the
+                            whitespace in their market and claim it with authority.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Image Side -->
+                <div class="reveal order-1 md:order-2">
+                    <div class="glass-card relative aspect-[3/4] group overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-neutral-900 transition duration-700 ease-out group-hover:scale-105">
+                            <img src="assets/images/founder.jpg" alt="Babose Lungile Shadreck"
+                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500 grayscale group-hover:grayscale-0">
+                        </div>
+
+                        <!-- Texture Overlay -->
+                        <div class="absolute inset-0 bg-black/20 mix-blend-overlay"></div>
+                    </div>
+                    <p class="mt-4 text-xs font-bold uppercase tracking-widest text-brand-gray text-right">Babose
+                        Lungile Shadreck &mdash; Founder</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Philosophy Section (Refined) -->
+        <section class="border-t border-gray-900 bg-neutral-900/10 py-32 mb-32">
+            <div class="container mx-auto px-6">
+                <!-- Header -->
+                <div class="mb-20 reveal">
+                    <h2 class="text-4xl md:text-6xl font-heading font-bold text-white">OUR PHILOSOPHY</h2>
+                </div>
+
+                <div class="space-y-20">
+                    <!-- Block 1 -->
+                    <div
+                        class="reveal group grid grid-cols-1 md:grid-cols-12 gap-8 items-start border-b border-gray-800/50 pb-20 last:border-0 last:pb-0">
+                        <div class="md:col-span-4">
+                            <h3
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-green transition duration-300">
+                                Clarity as Advantage</h3>
+                        </div>
+                        <div class="md:col-span-8">
+                            <p class="text-xl text-gray-400 leading-relaxed max-w-2xl">
+                                In a saturated market, the clearest signal wins. We prioritize subtraction over
+                                addition, removing the non-essential to reveal the core truth of the brand.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Block 2 -->
+                    <div class="reveal group grid grid-cols-1 md:grid-cols-12 gap-8 items-start border-b border-gray-800/50 pb-20 last:border-0 last:pb-0"
+                        style="transition-delay: 150ms;">
+                        <div class="md:col-span-4">
+                            <h3
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-green transition duration-300">
+                                Design as Strategy</h3>
+                        </div>
+                        <div class="md:col-span-8">
+                            <p class="text-xl text-gray-400 leading-relaxed max-w-2xl">
+                                Aesthetics are not an afterthought; they are a strategic asset. We use design to solve
+                                business problems, not just to make things look expensive.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Block 3 -->
+                    <div class="reveal group grid grid-cols-1 md:grid-cols-12 gap-8 items-start"
+                        style="transition-delay: 300ms;">
+                        <div class="md:col-span-4">
+                            <h3
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-green transition duration-300">
+                                Execution as Proof</h3>
+                        </div>
+                        <div class="md:col-span-8">
+                            <p class="text-xl text-gray-400 leading-relaxed max-w-2xl">
+                                Thinking is visible in the making. The quality of the execution proves the depth of the
+                                strategy. We obsess over the details because they build the trust.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Positioning Statement -->
+        <section class="py-32 container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto reveal">
+                <p class="text-sm font-bold uppercase tracking-widest text-brand-green mb-8">Role</p>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold leading-tight text-white mb-12">
+                    WE ARE NOT A SERVICE SHOP.<br>
+                    WE ARE YOUR LONG-TERM STRATEGIC PARTNER.
+                </h2>
+                <a href="contact.html"
+                    class="inline-block border-b-2 border-white pb-1 text-lg font-bold uppercase tracking-widest hover:text-brand-green hover:border-brand-green transition duration-300">
+                    See How We Work
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-900 mt-32 bg-black relative z-10">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm text-gray-400">
+
+                <div class="md:col-span-1">
+                    <a href="index.html" class="block w-20 mb-6 opacity-100 hover:opacity-80 transition">
+                        <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-full object-contain">
+                    </a>
+                    <p class="leading-relaxed max-w-xs">
+                        Strategic clarity for ambitious brands.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Work</a></li>
+                        <li><a href="testimonials.html" class="hover:text-white transition">Voices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="https://www.linkedin.com/in/lungile-shadreck" class="hover:text-white transition"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/theroom.creates/" class="hover:text-white transition"
+                                target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Contact</h4>
+                    <ul class="space-y-4">
+                        <li><a href="mailto:theroomcreate@gmail.com"
+                                class="text-white hover:text-brand-green transition">theroomcreate@gmail.com</a>
+                        </li>
+                        <li>+267 78 303 156</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-20 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-xs opacity-50">
+                <p>&copy; 2026 The Room Consultancy.</p>
+                <p class="mt-2 md:mt-0">Clear. Credible. Commercial.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | The Room</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-brand-black text-brand-white bg-noise overflow-x-hidden selection:bg-brand-accent selection:text-white">
+
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="container mx-auto px-6 py-6 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="block w-24 md:w-32 transition duration-300 opacity-100 hover:opacity-80">
+                <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-12">
+                <a href="about.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">About</a>
+                <a href="services.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Services</a>
+                <a href="portfolio.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white pb-0.5 transition duration-300">Work</a>
+                <a href="testimonials.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Voices</a>
+
+                <!-- CTA -->
+                <a href="contact.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white hover:border-brand-green hover:text-brand-green transition duration-300 pb-0.5">
+                    Start Project
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed inset-0 glass z-50 flex flex-col justify-center px-10 backdrop-blur-2xl">
+        <div class="flex flex-col space-y-6">
+            <a href="about.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">About</a>
+            <a href="services.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Services</a>
+            <a href="portfolio.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Work</a>
+            <a href="testimonials.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Voices</a>
+            <a href="contact.html" class="text-4xl font-heading font-bold text-brand-green mt-8">Start Project</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- 1. Introduction Section -->
+        <section class="container mx-auto px-6 pt-48 pb-32 flex flex-col justify-end min-h-[50vh]">
+            <div class="reveal max-w-4xl">
+                <span
+                    class="text-brand-accent border-l-2 border-brand-accent pl-6 font-bold uppercase tracking-widest text-xs mb-8 block">Selected
+                    Work</span>
+                <h1
+                    class="text-5xl md:text-8xl font-heading font-bold mb-10 uppercase tracking-tighter leading-[0.9] text-white">
+                    Building Brands<br>That <span class="text-brand-medium">Endure.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-2xl">
+                    From luxury fashion to high-growth tech, we craft systems that define categories.
+                    Our work spans industries, yet the goal remains constant: <span class="text-white">clarity and
+                        impact.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Portfolio Grid -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24 md:gap-y-32">
+
+                <!-- Project 1: Calufia -->
+                <div onclick="openModal('calufia')" class="group cursor-pointer reveal">
+                    <div class="glass-card relative w-full aspect-[4/5] overflow-hidden mb-6">
+                        <div
+                            class="absolute inset-0 bg-neutral-900 group-hover:bg-brand-medium transition duration-700 ease-out">
+                            <img src="assets/images/projects/calufia/logo-mark.png" alt="Calufia"
+                                class="w-full h-full object-contain p-12 opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-500">
+                        </div>
+
+                        <!-- Hover Overlay -->
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition duration-500">
+                        </div>
+
+                        <!-- Label -->
+                        <div class="absolute top-6 right-6">
+                            <span
+                                class="bg-brand-accent text-brand-black text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm opacity-0 group-hover:opacity-100 transition duration-300">Identity
+                                System</span>
+                        </div>
+                    </div>
+
+                    <div
+                        class="flex justify-between items-end border-b border-gray-800 pb-4 group-hover:border-brand-accent transition duration-500">
+                        <div>
+                            <h2
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-accent transition">
+                                Calufia</h2>
+                            <span class="text-xs text-brand-accent uppercase tracking-widest mt-1 block">Fashion /
+                                Leather</span>
+                        </div>
+                        <span class="text-xs font-bold text-white mb-1 group-hover:translate-x-2 transition">01</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: Xirtam -->
+                <div onclick="openModal('xirtam')" class="group cursor-pointer reveal md:mt-24">
+                    <div class="glass-card relative w-full aspect-[4/5] overflow-hidden mb-6">
+                        <div
+                            class="absolute inset-0 bg-[#00AEEF] group-hover:bg-[#0077A3] transition duration-700 ease-out flex items-center justify-center">
+                            <!-- Xirtam Logo -->
+                            <img src="assets/images/projects/xirtam/LOGO white.png" alt="Xirtam Logo"
+                                class="w-1/2 h-auto object-contain group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500">
+                        </div>
+                    </div>
+
+                    <div
+                        class="flex justify-between items-end border-b border-gray-800 pb-4 group-hover:border-brand-accent transition duration-500">
+                        <div>
+                            <h2
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-accent transition">
+                                Xirtam</h2>
+                            <span class="text-xs text-brand-accent uppercase tracking-widest mt-1 block">Education /
+                                Brand Identity</span>
+                        </div>
+                        <span class="text-xs font-bold text-white mb-1 group-hover:translate-x-2 transition">02</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: Vetalier -->
+                <div onclick="openModal('vetalier')" class="group cursor-pointer reveal">
+                    <div class="glass-card relative w-full aspect-[4/5] overflow-hidden mb-6">
+                        <div
+                            class="absolute inset-0 bg-[#C8C25E] group-hover:bg-[#8B5A2B] transition duration-700 ease-out flex items-center justify-center">
+                            <!-- Using the brown logo on the yellow/lime background -->
+                            <img src="assets/images/projects/vetalier/V logo brown.png" alt="Vetalier"
+                                class="w-1/2 h-auto object-contain group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500">
+                        </div>
+                    </div>
+
+                    <div
+                        class="flex justify-between items-end border-b border-gray-800 pb-4 group-hover:border-brand-accent transition duration-500">
+                        <div>
+                            <h2
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-accent transition">
+                                Vetalier</h2>
+                            <span class="text-xs text-brand-accent uppercase tracking-widest mt-1 block">Fashion /
+                                Bespoke Wear</span>
+                        </div>
+                        <span class="text-xs font-bold text-white mb-1 group-hover:translate-x-2 transition">03</span>
+                    </div>
+                </div>
+
+                <!-- Project 4: Personal Work (Placeholder) -->
+                <div onclick="openModal('personal')" class="group cursor-pointer reveal md:mt-24">
+                    <div class="glass-card relative w-full aspect-[4/5] overflow-hidden mb-6">
+                        <div
+                            class="absolute inset-0 bg-neutral-900 group-hover:bg-brand-medium transition duration-700 ease-out flex items-center justify-center">
+                            <img src="assets/images/projects/personal/banner.jpg" alt="Personal Work"
+                                class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500">
+                        </div>
+                    </div>
+
+                    <div
+                        class="flex justify-between items-end border-b border-gray-800 pb-4 group-hover:border-brand-accent transition duration-500">
+                        <div>
+                            <h2
+                                class="text-3xl font-heading font-bold text-white group-hover:text-brand-accent transition">
+                                Personal</h2>
+                            <span class="text-xs text-brand-accent uppercase tracking-widest mt-1 block">Art /
+                                Experimentation</span>
+                        </div>
+                        <span class="text-xs font-bold text-white mb-1 group-hover:translate-x-2 transition">04</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Project Modal Overlay -->
+    <div id="project-modal" class="fixed inset-0 z-[100] hidden opacity-0 transition-opacity duration-500">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-brand-black/90 backdrop-blur-md" onclick="closeModal()"></div>
+
+        <!-- Modal Content Container -->
+        <div class="absolute inset-0 overflow-y-auto">
+            <div class="min-h-full flex items-center justify-center p-4 md:p-8">
+
+                <!-- Close Button -->
+                <button onclick="closeModal()"
+                    class="fixed top-6 right-6 md:top-10 md:right-10 z-[110] text-brand-white hover:text-brand-accent transition bg-brand-black/50 p-2 rounded-full backdrop-blur-md border border-brand-deep">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
+                    </svg>
+                </button>
+
+                <!-- CONTENT: Calufia -->
+                <div id="modal-calufia"
+                    class="bg-brand-black w-full max-w-7xl relative hidden transform transition-transform duration-500 scale-95 border border-brand-deep shadow-2xl">
+                    <div class="p-6 md:p-20">
+                        <!-- Header -->
+                        <header class="mb-20">
+                            <span
+                                class="text-brand-accent font-bold uppercase tracking-widest text-xs mb-6 block">Identity
+                                System</span>
+                            <h1
+                                class="text-5xl md:text-8xl font-heading font-bold mb-12 uppercase tracking-tighter leading-none">
+                                Calufia</h1>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-brand-accent/30 pt-8">
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Client</span><span
+                                        class="font-bold text-brand-white">Shanice Maposa</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Industry</span><span
+                                        class="font-bold text-brand-white">Fashion / Leather</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Services</span><span
+                                        class="font-bold text-brand-white">Identity, Strategy</span></div>
+                            </div>
+                        </header>
+
+                        <!-- Content -->
+                        <div class="aspect-[21/9] w-full bg-brand-dark mb-20 relative overflow-hidden group">
+                            <img src="assets/images/projects/calufia/lifestyle.jpg" alt="Calufia Lifestyle"
+                                class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-[2s]">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
+                            <div class="md:col-span-4">
+                                <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white">The Context</h2>
+                            </div>
+                            <div class="md:col-span-8 space-y-8 text-brand-accent leading-relaxed text-lg">
+                                <p>Requested by Shanice Maposa for her new fashion business, Calufia. Specializing in
+                                    leather products, the brand needed an identity that could convey both rugged
+                                    durability and high-end elegance.</p>
+                                <p>We developed a "container" concept for the logo—a monogram that acts as a window into
+                                    the materials themselves.</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-12">
+                            <div class="bg-white p-12 flex justify-center"><img
+                                    src="assets/images/projects/calufia/logo-full.png" class="max-w-2xl w-full"></div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                                <div class="bg-brand-white p-12 flex items-center justify-center"><img
+                                        src="assets/images/projects/calufia/logo-mark.png" class="w-full max-w-xs">
+                                </div>
+                                <div class="bg-brand-dark p-12 flex items-center justify-center"><img
+                                        src="assets/images/projects/calufia/brand-element.png" class="w-full max-w-xs">
+                                </div>
+                            </div>
+                            <div><img src="assets/images/projects/calufia/logo-variations.jpg" class="w-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTENT: Xirtam -->
+                <div id="modal-xirtam"
+                    class="bg-brand-black w-full max-w-7xl relative hidden transform transition-transform duration-500 scale-95 border border-brand-deep shadow-2xl">
+                    <div class="p-6 md:p-20">
+                        <!-- Header -->
+                        <header class="mb-20">
+                            <span
+                                class="text-brand-accent font-bold uppercase tracking-widest text-xs mb-6 block">Rebranding</span>
+                            <h1
+                                class="text-5xl md:text-8xl font-heading font-bold mb-12 uppercase tracking-tighter leading-none">
+                                Xirtam</h1>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-brand-accent/30 pt-8">
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Client</span><span
+                                        class="font-bold text-brand-white">Xirtam</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Founders</span><span
+                                        class="font-bold text-brand-white">Lungile Shadreck & Shanice Maposa</span>
+                                </div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Service</span><span
+                                        class="font-bold text-brand-white">Brand Identity (Logo Design)</span></div>
+                            </div>
+                        </header>
+
+                        <!-- Content -->
+                        <div
+                            class="aspect-[21/9] w-full bg-neutral-900 mb-20 relative overflow-hidden group flex items-center justify-center">
+                            <img src="assets/images/projects/xirtam/Icon.jpg" alt="Xirtam Visual"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-[2s]">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
+                            <div class="md:col-span-4">
+                                <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white sticky top-10">
+                                    Overview</h2>
+                            </div>
+                            <div class="md:col-span-8 space-y-8 text-brand-accent leading-relaxed text-lg">
+                                <p>Xirtam is an education initiative built to help IGCSE students overcome fear and
+                                    confusion around mathematics. The brand is grounded in a simple but powerful belief:
+                                    when maths makes sense, confidence follows. Xirtam delivers student-focused learning
+                                    through structured levels — Basics, Intermediate, and Advanced — prioritising
+                                    understanding over memorisation.</p>
+
+                                <h3 class="text-white font-bold text-xl mt-8 mb-4">The Challenge</h3>
+                                <p>The founders needed a brand identity that felt trustworthy, academic, and
+                                    student-centred, without being intimidating or overly rigid. The logo needed to
+                                    communicate clarity, progression, and confidence — appealing to both students and
+                                    parents — while positioning Xirtam as more than just tutoring.</p>
+
+                                <h3 class="text-white font-bold text-xl mt-8 mb-4">The Solution</h3>
+                                <p>I designed the Xirtam logo to act as a visual anchor for the brand’s philosophy:
+                                    structured learning, clarity, and growth. The mark supports Xirtam’s positioning as
+                                    a focused, exam-aligned maths programme that simplifies complex concepts and builds
+                                    strong foundations. The identity was designed to scale across print, digital, and
+                                    educational materials with consistency.</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-12">
+                            <!-- Visual Placeholder showing system -->
+                            <div class="aspect-video bg-[#00AEEF] w-full mb-4 flex items-center justify-center p-12">
+                                <img src="assets/images/projects/xirtam/Xirtam White-01.png"
+                                    class="h-full object-contain">
+                            </div>
+
+                            <!-- Brand Elements Grid -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div class="bg-white p-12 flex items-center justify-center aspect-square">
+                                    <img src="assets/images/projects/xirtam/LOGO.png" class="w-2/3 object-contain">
+                                </div>
+                                <div class="bg-neutral-900 p-12 flex items-center justify-center aspect-square">
+                                    <img src="assets/images/projects/xirtam/Xirtam Blues.png"
+                                        class="w-2/3 object-contain">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mt-20">
+                                <div class="md:col-span-4">
+                                    <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white">Outcome</h2>
+                                </div>
+                                <div class="md:col-span-8 space-y-8 text-brand-accent leading-relaxed text-lg">
+                                    <p>The project concluded with a finalized logo that now serves as the foundation of
+                                        Xirtam’s brand system. The identity clearly supports the programme’s promise of
+                                        structured, confidence-driven maths education and is actively used across
+                                        Xirtam’s learning materials and communications.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CONTENT: Vetalier -->
+                <div id="modal-vetalier"
+                    class="bg-brand-black w-full max-w-7xl relative hidden transform transition-transform duration-500 scale-95 border border-brand-deep shadow-2xl">
+                    <div class="p-6 md:p-20">
+                        <!-- Header -->
+                        <header class="mb-20">
+                            <span
+                                class="text-brand-accent font-bold uppercase tracking-widest text-xs mb-6 block">Identity
+                                System</span>
+                            <h1
+                                class="text-5xl md:text-8xl font-heading font-bold mb-12 uppercase tracking-tighter leading-none">
+                                Vetalier</h1>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-brand-accent/30 pt-8">
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Client</span><span
+                                        class="font-bold text-brand-white">Vetalier by Vetavi Marenga</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Industry</span><span
+                                        class="font-bold text-brand-white">Luxury Fashion</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Role</span><span
+                                        class="font-bold text-brand-white">Brand Strategy & Logo Design</span></div>
+                            </div>
+                        </header>
+
+                        <!-- Content -->
+                        <div class="aspect-[21/9] w-full bg-[#C8C25E] mb-20 relative overflow-hidden group">
+                            <img src="assets/images/projects/vetalier/Full Backdrop.jpg" alt="Vetalier Backdrop"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-[2s]">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
+                            <div class="md:col-span-4">
+                                <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white sticky top-10">
+                                    Overview</h2>
+                            </div>
+                            <div class="md:col-span-8 space-y-8 text-brand-accent leading-relaxed text-lg">
+                                <p>Vetalier is a Botswana-born fashion brand founded by Vetavi Marenga, rooted in
+                                    contemporary African luxury, movement, and refined craftsmanship. The project
+                                    focused on creating a distinct, scalable brand identity, anchored by a strong logo
+                                    system.</p>
+
+                                <h3 class="text-white font-bold text-xl mt-8 mb-4">The Challenge</h3>
+                                <p>Translate elegance, femininity, and movement into a logo that feels premium,
+                                    timeless, and culturally grounded—without relying on obvious or overused motifs.</p>
+
+                                <h3 class="text-white font-bold text-xl mt-8 mb-4">The Solution</h3>
+                                <p>We designed a complete logo system built around a stylized "V", inspired by flowing
+                                    fabric and tailoring strings in motion. The mark represents:</p>
+                                <ul class="list-disc pl-5 space-y-2 text-gray-400">
+                                    <li>Movement and grace</li>
+                                    <li>Feminine strength</li>
+                                    <li>Craftsmanship and process</li>
+                                </ul>
+                                <p class="mt-4">Paired with a refined serif wordmark and a nature-inspired color
+                                    palette, the identity was designed to work seamlessly across fashion, packaging, and
+                                    digital platforms.</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-12">
+                            <!-- Main Logo Presentation -->
+                            <div class="bg-[#C8C25E] p-12 flex justify-center items-center h-96">
+                                <img src="assets/images/projects/vetalier/V logo brown.png"
+                                    class="h-full object-contain filter drop-shadow-xl">
+                            </div>
+
+                            <!-- deliverable Grid -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <div class="aspect-square bg-neutral-900 overflow-hidden">
+                                    <img src="assets/images/projects/vetalier/1.jpg"
+                                        class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                                </div>
+                                <div class="aspect-square bg-neutral-900 overflow-hidden">
+                                    <img src="assets/images/projects/vetalier/2.jpg"
+                                        class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                                </div>
+                                <div class="aspect-square bg-neutral-900 overflow-hidden">
+                                    <img src="assets/images/projects/vetalier/3.jpg"
+                                        class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mt-20">
+                                <div class="md:col-span-4">
+                                    <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white">Outcome</h2>
+                                </div>
+                                <div class="md:col-span-8 space-y-8 text-brand-accent leading-relaxed text-lg">
+                                    <p>Vetalier now has a clear, confident brand foundation that supports future
+                                        collections, packaging, and digital presence—positioning the label as a modern
+                                        Afro-luxe fashion house with long-term credibility.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTENT: Personal (Placeholder) -->
+                <div id="modal-personal"
+                    class="bg-brand-black w-full max-w-7xl relative hidden transform transition-transform duration-500 scale-95 border border-brand-deep shadow-2xl">
+                    <div class="p-6 md:p-20">
+                        <header class="mb-20">
+                            <span class="text-brand-accent font-bold uppercase tracking-widest text-xs mb-6 block">Art &
+                                Experimentation</span>
+                            <h1
+                                class="text-5xl md:text-8xl font-heading font-bold mb-12 uppercase tracking-tighter leading-none">
+                                Personal Work</h1>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-brand-accent/30 pt-8">
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Role</span><span
+                                        class="font-bold text-brand-white">Artist / Designer</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Timeline</span><span
+                                        class="font-bold text-brand-white">2016 - Present</span></div>
+                                <div><span
+                                        class="block text-brand-accent text-xs uppercase tracking-widest mb-1">Focus</span><span
+                                        class="font-bold text-brand-white">Visual Exploration</span></div>
+                            </div>
+                        </header>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
+                            <div class="md:col-span-4">
+                                <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white sticky top-10">
+                                    The Journey</h2>
+                            </div>
+                            <div class="md:col-span-8 space-y-8 text-brand-accent leading-relaxed text-lg">
+                                <p>This collection represents nearly a decade of trial and error, learning, and
+                                    unlearning. It is a documentation of my continuous exploration across different
+                                    styles, mediums, techniques, and software—ranging from the Adobe Creative Suite to
+                                    DaVinci Resolve and app design tools.</p>
+                                <p>Unlike client work, this space is for pure expression and technical curiosity. It's
+                                    where I test boundaries, break rules, and find new ways to communicate visually.</p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
+                            <div class="md:col-span-4">
+                                <h2 class="text-xl font-bold uppercase tracking-wide text-brand-white sticky top-10">
+                                    Disciplines</h2>
+                            </div>
+                            <div class="md:col-span-8">
+                                <ul class="space-y-6">
+                                    <li class="border-b border-gray-800 pb-6">
+                                        <h3 class="text-2xl text-white font-heading font-bold mb-2">Typography</h3>
+                                        <p class="text-gray-400">Experimental layouts and custom type treatments.</p>
+                                    </li>
+                                    <li class="border-b border-gray-800 pb-6">
+                                        <h3 class="text-2xl text-white font-heading font-bold mb-2">Collage & Mixed
+                                            Media</h3>
+                                        <p class="text-gray-400">Digital and analog fusion posters.</p>
+                                    </li>
+                                    <li class="border-b border-gray-800 pb-6">
+                                        <h3 class="text-2xl text-white font-heading font-bold mb-2">Surreal & Conceptual
+                                        </h3>
+                                        <p class="text-gray-400">Visual metaphors and dream-like imagery.</p>
+                                    </li>
+                                    <li class="border-b border-gray-800 pb-6">
+                                        <h3 class="text-2xl text-white font-heading font-bold mb-2">Movie Posters</h3>
+                                        <p class="text-gray-400">Cinematic key art and reimaginings.</p>
+                                    </li>
+                                    <li class="border-b border-gray-800 pb-6">
+                                        <h3 class="text-2xl text-white font-heading font-bold mb-2">Packaging & Branding
+                                        </h3>
+                                        <p class="text-gray-400">Concept projects and visual identity systems.</p>
+                                    </li>
+                                    <li class="pb-6">
+                                        <h3 class="text-2xl text-white font-heading font-bold mb-2">Illustrations</h3>
+                                        <p class="text-gray-400">Digital painting and vector art.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Gallery Sections -->
+                        <div class="space-y-32">
+
+                            <!-- Mixed Media -->
+                            <div class="space-y-8">
+                                <h3 class="text-3xl font-heading font-bold text-white border-b border-gray-800 pb-4">
+                                    Mixed Media</h3>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <div class="aspect-[3/4] bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Posters/Collage & Mixed Media Posters/PRIDE K no lyrics.png"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                    <div class="aspect-[3/4] bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Posters/Collage & Mixed Media Posters/img-27.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Typography -->
+                            <div class="space-y-8">
+                                <h3 class="text-3xl font-heading font-bold text-white border-b border-gray-800 pb-4">
+                                    Typography</h3>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Typographs/Glass Morphism Effect 2.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    </div>
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Typographs/Glass Morphism Effect.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    </div>
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Typographs/SnapInsta.to_332964309_3066147527012080_1089241071090454448_n.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    </div>
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Typographs/SnapInsta.to_333089028_925139702242832_885889258887401045_n.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    </div>
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Typographs/SnapInsta.to_333705805_189971783728453_4974438951776612544_n.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    </div>
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Typographs/SnapInsta.to_334139712_215465387683616_5164463997553685324_n.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Packaging & Branding -->
+                            <div class="space-y-8">
+                                <h3 class="text-3xl font-heading font-bold text-white border-b border-gray-800 pb-4">
+                                    Packaging & Branding</h3>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <!-- Farmhouse Kitchens -->
+                                    <div class="md:col-span-2 grid grid-cols-2 md:grid-cols-4 gap-4">
+                                        <img src="assets/images/projects/personal/Packaging & Branding/My Farmhouse Kitchens/image-007.jpg"
+                                            class="w-full h-auto rounded-sm hover:opacity-80 transition">
+                                        <img src="assets/images/projects/personal/Packaging & Branding/My Farmhouse Kitchens/image-008.jpg"
+                                            class="w-full h-auto rounded-sm hover:opacity-80 transition">
+                                        <img src="assets/images/projects/personal/Packaging & Branding/My Farmhouse Kitchens/image-009.jpg"
+                                            class="w-full h-auto rounded-sm hover:opacity-80 transition">
+                                        <img src="assets/images/projects/personal/Packaging & Branding/My Farmhouse Kitchens/image-010.jpg"
+                                            class="w-full h-auto rounded-sm hover:opacity-80 transition">
+                                    </div>
+                                    <!-- Calufia Posters -->
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Packaging & Branding/My Farmhouse Kitchens/Leather Tag- Whole Hide.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                    <div class="aspect-square bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Packaging & Branding/My Farmhouse Kitchens/Woman Wears Canvas Bag Mockup.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Illustrations -->
+                            <div class="space-y-8">
+                                <h3 class="text-3xl font-heading font-bold text-white border-b border-gray-800 pb-4">
+                                    Illustrations</h3>
+                                <div class="columns-1 md:columns-3 gap-4 space-y-4">
+                                    <img src="assets/images/projects/personal/Illustrations/Godfidence 2.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/JUST DO IT.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/liquid.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/Untitled-5.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/img-aa.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/img-41.png"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/img-5.png"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/img-13.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                    <img src="assets/images/projects/personal/Illustrations/img-26.jpg"
+                                        class="w-full hover:opacity-80 transition duration-500 rounded-sm">
+                                </div>
+                            </div>
+
+                            <!-- Movie Posters -->
+                            <div class="space-y-8">
+                                <h3 class="text-3xl font-heading font-bold text-white border-b border-gray-800 pb-4">
+                                    Movie Posters</h3>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <div class="aspect-[2/3] bg-neutral-900 overflow-hidden group">
+                                        <img src="assets/images/projects/personal/Movie Posters/Inglorius.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                    <div class="aspect-[2/3] bg-neutral-900 overflow-hidden group">
+                                        <img src="assets/images/projects/personal/Movie Posters/Parasite.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Surreal & Conceptual -->
+                            <div class="space-y-8">
+                                <h3 class="text-3xl font-heading font-bold text-white border-b border-gray-800 pb-4">
+                                    Surreal & Conceptual</h3>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <div class="aspect-[4/5] bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Posters/Surreal & Conceptual Posters/Unreal.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                    <div class="aspect-[4/5] bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Posters/Surreal & Conceptual Posters/img-4_2025-09-24_121838.328595.jpg.png"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                    <div class="aspect-[4/5] bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Posters/Surreal & Conceptual Posters/img-25.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                    <div class="aspect-[4/5] bg-neutral-900 overflow-hidden group"><img
+                                            src="assets/images/projects/personal/Posters/Surreal & Conceptual Posters/img-6.jpg"
+                                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="border-t border-gray-900 mt-32 bg-black relative z-10">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm text-gray-400">
+
+                <div class="md:col-span-1">
+                    <a href="index.html" class="block w-20 mb-6 opacity-100 hover:opacity-80 transition">
+                        <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+                    </a>
+                    <p class="leading-relaxed max-w-xs">
+                        Strategic clarity for ambitious brands.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Work</a></li>
+                        <li><a href="testimonials.html" class="hover:text-white transition">Voices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="https://www.linkedin.com/in/lungile-shadreck" class="hover:text-white transition"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/theroom.creates/" class="hover:text-white transition"
+                                target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Contact</h4>
+                    <ul class="space-y-4">
+                        <li><a href="mailto:theroomcreate@gmail.com"
+                                class="text-white hover:text-brand-green transition">theroomcreate@gmail.com</a>
+                        </li>
+                        <li>+267 78 303 156</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-20 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-xs opacity-50">
+                <p>&copy; 2026 The Room Consultancy.</p>
+                <p class="mt-2 md:mt-0">Clear. Credible. Commercial.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

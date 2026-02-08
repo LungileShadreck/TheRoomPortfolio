@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calufia | The Room</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-brand-black text-brand-white bg-noise overflow-x-hidden selection:bg-brand-green selection:text-white">
+
+    <nav class="container mx-auto px-6 py-8 flex justify-between items-center relative z-50">
+        <!-- Logo -->
+        <a href="index.html" class="block w-24 md:w-32 transition duration-300 opacity-100 hover:opacity-80">
+            <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-12">
+            <a href="about.html"
+                class="text-xs font-bold uppercase tracking-widest text-brand-gray hover:text-white transition duration-300">About</a>
+            <a href="services.html"
+                class="text-xs font-bold uppercase tracking-widest text-brand-gray hover:text-white transition duration-300">Services</a>
+            <a href="portfolio.html"
+                class="text-xs font-bold uppercase tracking-widest text-brand-gray hover:text-white transition duration-300">Work</a>
+            <a href="testimonials.html"
+                class="text-xs font-bold uppercase tracking-widest text-brand-gray hover:text-white transition duration-300">Voices</a>
+
+            <!-- CTA -->
+            <a href="contact.html"
+                class="text-xs font-bold uppercase tracking-widest text-white border-b border-white hover:border-brand-green hover:text-brand-green transition duration-300 pb-0.5">
+                Start Project
+            </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                </path>
+            </svg>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-brand-black z-40 flex flex-col justify-center px-10">
+        <div class="flex flex-col space-y-6">
+            <a href="about.html"
+                class="text-4xl font-heading font-bold text-white hover:text-brand-gray transition">About</a>
+            <a href="services.html"
+                class="text-4xl font-heading font-bold text-white hover:text-brand-gray transition">Services</a>
+            <a href="portfolio.html"
+                class="text-4xl font-heading font-bold text-white hover:text-brand-gray transition">Work</a>
+            <a href="testimonials.html"
+                class="text-4xl font-heading font-bold text-white hover:text-brand-gray transition">Voices</a>
+            <a href="contact.html" class="text-4xl font-heading font-bold text-brand-green mt-8">Start Project</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- 1. Project Header & Hero -->
+        <header class="h-[80vh] flex flex-col justify-end pb-20 container mx-auto px-6">
+            <div class="reveal">
+                <span class="text-brand-green font-bold uppercase tracking-widest text-xs mb-6 block">Client
+                    Commission</span>
+                <h1 class="text-6xl md:text-9xl font-heading font-bold mb-12 uppercase tracking-tighter leading-none">
+                    Calufia
+                </h1>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 border-t border-brand-green/50 pt-8 reveal"
+                style="transition-delay: 200ms;">
+                <div>
+                    <span class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Industry</span>
+                    <span class="font-bold text-lg">Fashion / Leather</span>
+                </div>
+                <div>
+                    <span class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Services</span>
+                    <span class="font-bold text-lg">Identity, Strategy, Design</span>
+                </div>
+                <div>
+                    <span class="block text-gray-500 text-xs uppercase tracking-widest mb-2">Founder</span>
+                    <span class="font-bold text-lg">Shanice Maposa</span>
+                </div>
+                <div class="flex justify-start md:justify-end items-end mt-8 md:mt-0">
+                    <span class="text-xs font-bold uppercase tracking-widest animate-pulse text-brand-green">Read Case
+                        Study</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Visual Hero -->
+        <section class="w-full aspect-[21/9] bg-neutral-900 mb-24 reveal relative overflow-hidden group">
+            <img src="assets/images/projects/calufia/lifestyle.jpg" alt="Calufia Lifestyle Model"
+                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-[2s] ease-out">
+            <div class="absolute inset-0 bg-black/20 mix-blend-overlay"></div>
+        </section>
+
+        <!-- 2. Context (The Ask) -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+                <div class="md:col-span-4 reveal">
+                    <h2 class="text-2xl font-bold uppercase tracking-wide text-brand-white sticky top-32">The Context
+                    </h2>
+                </div>
+                <div class="md:col-span-8 space-y-12 reveal">
+                    <div>
+                        <h3 class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">The Problem</h3>
+                        <p class="text-xl md:text-2xl font-light leading-relaxed text-gray-300">
+                            Calufia, a fashion brand specializing in leather, needed to find its voice. Shanice Maposa,
+                            the founder, required a brand identity that felt established yet versatile enough to span
+                            various media and product lines.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Constraints</h3>
+                            <p class="text-gray-400 text-lg leading-relaxed">
+                                The identity needed to balance the raw texture of leather with high-fashion elegance,
+                                without limiting future expansion.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-4">Objective</h3>
+                            <p class="text-gray-400 text-lg leading-relaxed">
+                                Create a logo system that acts as a "container" for expression—allowing image and color
+                                fill while remaining recognizable.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. The Approach (Strategy & Execution) -->
+        <section class="bg-neutral-900/10 border-y border-gray-900 py-32 mb-32 md:mb-48">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+                    <div class="md:col-span-4 reveal">
+                        <h2 class="text-2xl font-bold uppercase tracking-wide text-brand-white sticky top-32">The
+                            Approach</h2>
+                    </div>
+                    <div class="md:col-span-8 space-y-20 reveal">
+                        <!-- Strategy Block -->
+                        <div>
+                            <h3 class="text-3xl font-heading font-bold text-white mb-6">The "Container" Concept</h3>
+                            <p class="text-lg text-gray-400 leading-relaxed mb-8 max-w-2xl">
+                                We designed the "C" monogram not just as a letter, but as a window. This allows the
+                                brand to feature textures—leather, fabric, landscapes—directly within the logo mark,
+                                symbolizing that Calufia is defined by the quality of its materials.
+                            </p>
+                        </div>
+
+                        <!-- Execution Block -->
+                        <div>
+                            <h3 class="text-3xl font-heading font-bold text-white mb-6">Visual System</h3>
+                            <p class="text-lg text-gray-400 leading-relaxed mb-8 max-w-2xl">
+                                The final identity uses a refined maroon, black, and cream palette for timeless
+                                elegance. The primary logo functions as a strong, standalone mark, while variations
+                                adapt to digital and print contexts seamlessly.
+                            </p>
+                            <!-- Visual Placeholder showing system -->
+                            <div class="w-full mb-4">
+                                <img src="assets/images/projects/calufia/logo-variations.jpg"
+                                    alt="Calufia Logo Variations" class="w-full h-auto">
+                            </div>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest">Fig 1. Responsive Logo
+                                System</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Outcome (Gallery) -->
+        <section class="container mx-auto px-6 space-y-32 mb-32">
+            <!-- Full Width Image -->
+            <div class="reveal">
+                <div class="bg-neutral-800 mb-4 flex justify-center py-20">
+                    <img src="assets/images/projects/calufia/logo-full.png" alt="Calufia Full Logo"
+                        class="max-w-2xl w-full h-auto">
+                </div>
+                <div class="flex justify-between items-baseline border-b border-gray-900 pb-2">
+                    <span class="text-xs text-gray-500 uppercase tracking-widest">Primary Identity</span>
+                </div>
+            </div>
+
+            <!-- 2-Col Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="reveal">
+                    <div class="mb-4 bg-white p-12 flex items-center justify-center">
+                        <img src="assets/images/projects/calufia/logo-mark.png" alt="Calufia Monogram"
+                            class="w-full h-auto max-w-xs">
+                    </div>
+                    <span
+                        class="text-xs text-gray-500 uppercase tracking-widest block border-b border-gray-900 pb-2">Monogram
+                        Mark</span>
+                </div>
+                <div class="reveal md:mt-24">
+                    <div class="mb-4 bg-neutral-900 p-12 flex items-center justify-center">
+                        <img src="assets/images/projects/calufia/brand-element.png" alt="Calufia Brand Element"
+                            class="w-full h-auto max-w-xs">
+                    </div>
+                    <span
+                        class="text-xs text-gray-500 uppercase tracking-widest block border-b border-gray-900 pb-2">Secondary
+                        Element</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Navigation -->
+        <section class="border-t border-gray-900 py-32 container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end">
+                <a href="portfolio.html"
+                    class="hidden md:block text-xs font-bold uppercase tracking-widest text-gray-500 hover:text-white transition mb-2">
+                    &larr; WORK
+                </a>
+
+                <div class="text-right group">
+                    <span class="block text-gray-500 text-xs uppercase tracking-widest mb-4">Next Case</span>
+                    <a href="portfolio.html"
+                        class="text-5xl md:text-8xl font-heading font-bold hover:text-brand-green transition block">VIEW
+                        ALL</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-900 mt-32 bg-brand-black relative z-10">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm text-brand-gray">
+
+                <div class="md:col-span-1">
+                    <a href="index.html" class="block w-20 mb-6 opacity-100 hover:opacity-80 transition">
+                        <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+                    </a>
+                    <p class="leading-relaxed max-w-xs">
+                        Strategic clarity for ambitious brands.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Work</a></li>
+                        <li><a href="testimonials.html" class="hover:text-white transition">Voices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="https://www.linkedin.com/in/lungile-shadreck" class="hover:text-white transition"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/theroom.creates/" class="hover:text-white transition"
+                                target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Contact</h4>
+                    <ul class="space-y-4">
+                        <li><a href="mailto:theroomcreate@gmail.com"
+                                class="text-brand-white hover:text-brand-green transition">theroomcreate@gmail.com</a>
+                        </li>
+                        <li>+267 78 303 156</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-20 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-xs opacity-50">
+                <p>&copy; 2026 The Room Consultancy.</p>
+                <p class="mt-2 md:mt-0">Clear. Credible. Commercial.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

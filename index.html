@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Room | Strategic Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-brand-black text-brand-white bg-noise overflow-x-hidden selection:bg-brand-accent selection:text-white">
+
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="container mx-auto px-6 py-6 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="block w-24 md:w-32 transition duration-300 opacity-100 hover:opacity-80">
+                <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-12">
+                <a href="about.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">About</a>
+                <a href="services.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Services</a>
+                <a href="portfolio.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Work</a>
+                <a href="testimonials.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Voices</a>
+
+                <!-- CTA -->
+                <a href="contact.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white hover:border-brand-green hover:text-brand-green transition duration-300 pb-0.5">
+                    Start Project
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed inset-0 glass z-50 flex flex-col justify-center px-10 backdrop-blur-2xl">
+        <div class="flex flex-col space-y-6">
+            <a href="about.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">About</a>
+            <a href="services.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Services</a>
+            <a href="portfolio.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Work</a>
+            <a href="testimonials.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Voices</a>
+            <a href="contact.html" class="text-4xl font-heading font-bold text-brand-green mt-8">Start Project</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section
+            class="min-h-screen flex flex-col justify-start md:justify-center container mx-auto px-6 relative pt-48 md:pt-24">
+            <div class="reveal">
+                <h2 class="text-brand-accent font-bold uppercase tracking-widest text-xs mb-6">Strategic Design
+                    Consultancy</h2>
+                <h1
+                    class="text-5xl md:text-8xl font-heading font-bold mb-10 uppercase tracking-tighter leading-none text-white">
+                    Clear.<br>
+                    Credible.<br>
+                    Commercial.
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 max-w-xl leading-relaxed">
+                    We build brands that cut through the noise. No fluff, just strategy and design that drives revenue.
+                </p>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-12 left-6 animate-bounce">
+                <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2"
+                        d="M19 14l-7 7m0 0l-7-7m7 7V3">
+                    </path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Selected Work Teaser -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="flex justify-between items-end mb-16 border-b border-brand-deep pb-6 reveal">
+                <h2 class="text-2xl font-bold uppercase tracking-wide text-brand-white">Selected Work</h2>
+                <a href="portfolio.html"
+                    class="text-xs font-bold uppercase tracking-widest text-brand-accent hover:text-brand-white transition">View
+                    All</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Project Card 1 -->
+                <a href="portfolio.html" class="block group reveal">
+                    <div class="glass-card aspect-[4/3] mb-6 relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-neutral-900 group-hover:scale-105 transition duration-700 ease-out">
+                            <img src="assets/images/projects/calufia/lifestyle.jpg" alt="Calufia"
+                                class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-500">
+                        </div>
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition duration-500">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-green transition mb-1">
+                                Calufia
+                            </h3>
+                            <span class="text-xs text-brand-accent uppercase tracking-widest">Fashion / Identity</span>
+                        </div>
+                        <span
+                            class="text-white text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition transform translate-y-2 group-hover:translate-y-0">View</span>
+                    </div>
+                </a>
+
+                <!-- Project Card 2 -->
+                <a href="portfolio.html" class="block group reveal md:mt-24">
+                    <div class="glass-card aspect-[4/3] mb-6 relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-[#00AEEF] group-hover:bg-[#0077A3] group-hover:scale-105 transition duration-700 ease-out flex items-center justify-center">
+                            <!-- Xirtam Logo -->
+                            <img src="assets/images/projects/xirtam/LOGO white.png" alt="Xirtam"
+                                class="w-1/2 h-auto object-contain transition duration-500">
+                        </div>
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-green transition mb-1">
+                                Xirtam</h3>
+                            <span class="text-xs text-brand-accent uppercase tracking-widest">Education / Brand
+                                Identity</span>
+                        </div>
+                        <span
+                            class="text-white text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition transform translate-y-2 group-hover:translate-y-0">View</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Philosophy / Services Teaser -->
+        <section class="bg-neutral-950 py-32 md:py-48 mb-32 border-y border-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="reveal">
+                        <h2
+                            class="text-4xl md:text-6xl font-heading font-bold mb-8 uppercase tracking-tighter text-white">
+                            We don't just<br>make things<br><span class="text-brand-green">pretty.</span>
+                        </h2>
+                    </div>
+                    <div class="space-y-8 reveal">
+                        <p class="text-xl text-gray-300 leading-relaxed font-light">
+                            We dig deep into the core of your business to extract the truth. Then we translate that
+                            truth
+                            into a visual language that commands authority.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-center space-x-4 text-white">
+                                <span class="w-2 h-2 bg-brand-green rounded-full"></span>
+                                <span class="uppercase tracking-widest text-xs font-bold">Brand Strategy</span>
+                            </li>
+                            <li class="flex items-center space-x-4 text-white">
+                                <span class="w-2 h-2 bg-brand-green rounded-full"></span>
+                                <span class="uppercase tracking-widest text-xs font-bold">Visual Identity</span>
+                            </li>
+                            <li class="flex items-center space-x-4 text-white">
+                                <span class="w-2 h-2 bg-brand-green rounded-full"></span>
+                                <span class="uppercase tracking-widest text-xs font-bold">Digital Experience</span>
+                            </li>
+                        </ul>
+                        <a href="services.html"
+                            class="inline-block mt-8 text-brand-green font-bold uppercase tracking-widest border-b border-brand-green pb-1 hover:text-white hover:border-white transition">Full
+                            Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-900 mt-32 bg-black relative z-10">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm text-gray-400">
+
+                <div class="md:col-span-1">
+                    <a href="index.html" class="block w-20 mb-6 opacity-100 hover:opacity-80 transition">
+                        <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+                    </a>
+                    <p class="leading-relaxed max-w-xs">
+                        Strategic clarity for ambitious brands.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Work</a></li>
+                        <li><a href="testimonials.html" class="hover:text-white transition">Voices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="https://www.linkedin.com/in/lungile-shadreck" class="hover:text-white transition"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/theroom.creates/" class="hover:text-white transition"
+                                target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Contact</h4>
+                    <ul class="space-y-4">
+                        <li><a href="mailto:theroomcreate@gmail.com"
+                                class="text-white hover:text-brand-green transition">theroomcreate@gmail.com</a>
+                        </li>
+                        <li>+267 78 303 156</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-20 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-xs opacity-50">
+                <p>&copy; 2026 The Room Consultancy.</p>
+                <p class="mt-2 md:mt-0">Clear. Credible. Commercial.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

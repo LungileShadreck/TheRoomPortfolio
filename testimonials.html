@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voices | The Room</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-brand-black text-brand-white bg-noise overflow-x-hidden selection:bg-brand-green selection:text-white">
+
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="container mx-auto px-6 py-6 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="block w-24 md:w-32 transition duration-300 opacity-100 hover:opacity-80">
+                <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-auto">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-12">
+                <a href="about.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">About</a>
+                <a href="services.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Services</a>
+                <a href="portfolio.html"
+                    class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-white transition duration-300">Work</a>
+                <a href="testimonials.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white pb-0.5 transition duration-300">Voices</a>
+
+                <!-- CTA -->
+                <a href="contact.html"
+                    class="text-xs font-bold uppercase tracking-widest text-white border-b border-white hover:border-brand-green hover:text-brand-green transition duration-300 pb-0.5">
+                    Start Project
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed inset-0 glass z-50 flex flex-col justify-center px-10 backdrop-blur-2xl">
+        <div class="flex flex-col space-y-6">
+            <a href="about.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">About</a>
+            <a href="services.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Services</a>
+            <a href="portfolio.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Work</a>
+            <a href="testimonials.html"
+                class="text-4xl font-heading font-bold text-white hover:text-gray-400 transition">Voices</a>
+            <a href="contact.html" class="text-4xl font-heading font-bold text-brand-green mt-8">Start Project</a>
+        </div>
+    </div>
+
+    <main class="pt-48 pb-20">
+        <!-- 1. Intro -->
+        <section class="container mx-auto px-6 mb-32 md:mb-48">
+            <div class="max-w-4xl reveal">
+                <h1 class="text-5xl md:text-8xl font-heading font-bold mb-10 tracking-tighter leading-[0.9]">
+                    UNFILTERED<br>OPINIONS.
+                </h1>
+                <p
+                    class="text-xl md:text-2xl leading-relaxed text-gray-300 border-l-2 border-brand-green pl-6 max-w-2xl">
+                    The only metric that matters is impact. Here is what happens when strategy meets execution.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Testimonial Grid -->
+        <section class="container mx-auto px-6 mb-32">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-12">
+
+                <!-- Quote 1 -->
+                <div class="glass-card p-10 rounded-lg reveal">
+                    <div class="mb-8">
+                        <span class="text-brand-green text-4xl block mb-2">&ldquo;</span>
+                        <p class="text-2xl md:text-3xl font-heading font-bold leading-tight text-white">
+                            The Room didn't just redesign my logo. They fundamentally reshaped how I talk about
+                            Calufia's
+                            value.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 border-t border-gray-500/30 pt-4">
+                        <div class="h-10 w-10 bg-neutral-800 rounded-full flex-shrink-0"></div>
+                        <div>
+                            <span class="block text-sm font-bold text-white uppercase tracking-widest">Shanice
+                                Maposa</span>
+                            <span class="block text-xs text-gray-500 uppercase tracking-widest">Creative Designer &
+                                Founder of Calufia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote 2 (Offset) -->
+                <div class="glass-card p-10 rounded-lg reveal md:mt-24 border-t-2 border-brand-green">
+                    <div class="mb-8">
+                        <span class="text-white text-4xl block mb-2">&ldquo;</span>
+                        <p class="text-2xl md:text-3xl font-heading font-bold leading-tight text-white">
+                            Working with Lungile was intense in the best way. They push you to find the truth. The
+                            result is a brand that feels dangerously effective.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 border-t border-gray-500/30 pt-4">
+                        <div class="h-10 w-10 bg-neutral-800 rounded-full flex-shrink-0"></div>
+                        <div>
+                            <span class="block text-sm font-bold text-white uppercase tracking-widest">Vetavi
+                                Marenga</span>
+                            <span class="block text-xs text-gray-500 uppercase tracking-widest">Founder of
+                                Vetalier</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. CTA -->
+        <section class="container mx-auto px-6 text-center reveal">
+            <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-12">
+                JOIN THE CONVERSATION.
+            </h2>
+            <a href="contact.html"
+                class="inline-block border-b-2 border-white pb-1 text-lg font-bold uppercase tracking-widest hover:text-brand-green hover:border-brand-green transition duration-300">
+                Start a Project
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-900 mt-32 bg-black relative z-10">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm text-gray-400">
+
+                <div class="md:col-span-1">
+                    <a href="index.html" class="block w-20 mb-6 opacity-100 hover:opacity-80 transition">
+                        <img src="assets/images/logo-white.png" alt="The Room" class="w-full h-full object-contain">
+                    </a>
+                    <p class="leading-relaxed max-w-xs">
+                        Strategic clarity for ambitious brands.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Work</a></li>
+                        <li><a href="testimonials.html" class="hover:text-white transition">Voices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="https://www.linkedin.com/in/lungile-shadreck" class="hover:text-white transition"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/theroom.creates/" class="hover:text-white transition"
+                                target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-6 uppercase tracking-widest text-xs">Contact</h4>
+                    <ul class="space-y-4">
+                        <li><a href="mailto:theroomcreate@gmail.com"
+                                class="text-white hover:text-brand-green transition">theroomcreate@gmail.com</a>
+                        </li>
+                        <li>+267 78 303 156</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-20 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-xs opacity-50">
+                <p>&copy; 2026 The Room Consultancy.</p>
+                <p class="mt-2 md:mt-0">Clear. Credible. Commercial.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
